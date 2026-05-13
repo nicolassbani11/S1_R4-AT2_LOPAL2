@@ -1,7 +1,10 @@
-let soma = 0;
-// a soma de todos os os números de 1 a 10
-for (let i = 1; i <= 10; i++) {
-  soma = soma += i;
+let numero = Number(prompt("Digite um número:"));
+if (isNaN(numero)) {
+    alert("Por favor, digite um número válido.");
+} else {
+    let mensagem  = `tabuada do ${numero}:  `;
+    for (let i = 1; i <= 10; i++) {
+        mensagem += `${numero} x ${i} = ${numero * i}  `;
+    }
+    alert(mensagem);
 }
-
-alert (`A soma de 1 até 10 é: ${soma}`);
