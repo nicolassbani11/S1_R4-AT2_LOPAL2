@@ -1,6 +1,7 @@
-let mensagem = "contagem regressiva: ";
-for (let i = 10; i >= 0; i--) {
-    //mensagem = a "10 9 8 7 6 5 4 3 2 1 0"
-    mensagem = `${mensagem} ${i}`;
+let soma = 0;
+// a soma de todos os os números de 1 a 10
+for (let i = 1; i <= 10; i++) {
+  soma = soma += i;
 }
-    alert (mensagem);
+
+alert (`A soma de 1 até 10 é: ${soma}`);
